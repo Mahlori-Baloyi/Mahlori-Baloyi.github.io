@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox Bottleneck Case Study | Mahlori Baloyi</title>
+<meta name="description" content="A financial administration workflow investigation that identified a system design behaviour causing client onboarding delays.">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+main{max-width:760px;margin:0 auto;padding:88px 20px 64px}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.15;margin:.3em 0 .4em}
+h2{font-size:1.45rem;margin:2.4em 0 .5em;padding-top:.8em;border-top:2px solid var(--ink)}
+p{margin:.6em 0}
+.meta{font-family:var(--sans);color:var(--mute);font-size:.95rem}
+.lede{font-size:1.2rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+.action{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1rem;border:1px solid var(--acc);font-family:var(--sans);font-weight:600;text-decoration:none}
+.action.primary{background:var(--acc);color:#fff}
+.pdf-viewer{width:100%;height:min(80vh,850px);border:1px solid var(--line);background:var(--card)}
+@media(max-width:600px){.pdf-viewer{height:70vh}}
+</style>
+</head>
+<body>
+<header id="header">
+<div class="header-inner">
+<h1 class="logo"><a href="index.html">Mahlori</a></h1>
+<nav id="navbar">
+<ul>
+<li><a href="index.html#hero">Home</a></li>
+<li><a href="index.html#about">About</a></li>
+<li><a href="index.html#tools">Tools</a></li>
+<li><a href="index.html#portfolio">Portfolio</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+<i class="bi bi-list mobile-nav-toggle" role="button" tabindex="0" aria-label="Open navigation" aria-expanded="false"></i>
+</nav>
+</div>
+</header>
+
+<main>
+<p class="meta">Case study · Process analysis · Financial operations</p>
+<h1>Inbox bottleneck case study</h1>
+<p class="lede">A financial administration firm was onboarding clients more slowly than expected through a central email inbox. Headcount could not be increased, and moving staff in from other teams only moved the bottleneck. The investigation found that the system was not technically failing. One design behaviour was creating the delay.</p>
+
+<div class="actions">
+<a class="action primary" href="Inbox_Bottleneck_Case_Study.pdf" download><i class="bi bi-download"></i> Download PDF</a>
+<a class="action" href="Inbox_Bottleneck_Case_Study.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Open PDF</a>
+</div>
+
+<h2>Case study document</h2>
+<object class="pdf-viewer" data="Inbox_Bottleneck_Case_Study.pdf" type="application/pdf">
+<p>View the document in a new tab: <a href="Inbox_Bottleneck_Case_Study.pdf" target="_blank" rel="noopener">Inbox Bottleneck Case Study PDF</a>.</p>
+</object>
+</main>
+
+<footer>
+<div class="container"><p>&copy; Mahlori Baloyi. All rights reserved.</p></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
